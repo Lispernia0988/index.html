@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi página web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Bienvenidos a mi página web</h1>
+        <p>Un espacio para compartir información</p>
+    </header>
+
+    <!-- FOTO -->
+    <section class="foto">
+        <img src="imagen.jpg" alt="Imagen principal">
+    </section>
+
+    <!-- CONTENIDO -->
+    <main>
+        <h2>Contenido principal</h2>
+        <p>
+            Esta página web fue creada utilizando HTML y CSS.
+            Aquí podemos compartir información e imágenes.
+        </p>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2026 Mi página web - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
